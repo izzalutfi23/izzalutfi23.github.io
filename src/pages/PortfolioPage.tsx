@@ -15,45 +15,15 @@ interface PortfolioItem {
 
 const PortfolioPage = () => {
   const [selectedPortfolio, setSelectedPortfolio] = useState<PortfolioItem | null>(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
   const portfolios = portfolioData as PortfolioItem[];
 
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = 'Portfolio | Muhammad Izza Lutfi';
-
-    // Process images - call the same function as init.js
-    const $ = window.$;
-    if ($ && typeof (window as unknown as { dizme_tm_data_images?: () => void }).dizme_tm_data_images === 'function') {
-      // Call the global function from init.js
-      (window as unknown as { dizme_tm_data_images: () => void }).dizme_tm_data_images();
-    } else if ($) {
-      // Fallback: manually process images like dizme_tm_data_images does
-      $(".dizme_tm_news .main").each(function(this: HTMLElement) {
-        const $el = $(this);
-        const url = $el.data("img-url");
-        if (url) {
-          $el.css("backgroundImage", "url(" + url + ")");
-        }
-      });
-    }
   }, []);
 
-  const openModal = (portfolio: PortfolioItem) => {
-    setSelectedPortfolio(portfolio);
-    setIsModalOpen(true);
-    window.$?.(".dizme_tm_modalbox").addClass("opened");
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-    setSelectedPortfolio(null);
-    window.$?.(".dizme_tm_modalbox").removeClass("opened");
-    window.$?.(".dizme_tm_modalbox .description_wrap").html("");
-  };
-
-  // Fix image paths
-  const fixImagePath = (path: string) => path;
+  const openModal = (portfolio: PortfolioItem) => setSelectedPortfolio(portfolio);
+  const closeModal = () => setSelectedPortfolio(null);
 
   return (
     <div className="dizme_tm_section" id="portfolio">
@@ -70,8 +40,7 @@ const PortfolioPage = () => {
                 <li key={portfolio.id} className="wow fadeInUp" data-wow-duration="1s">
                   <div className="list_inner">
                     <div className="image">
-                      <img src={fixImagePath(portfolio.image)} alt={portfolio.title} />
-                      <div className="main" data-img-url={fixImagePath(portfolio.image)} style={{ backgroundImage: `url(${fixImagePath(portfolio.image)})` }}></div>
+                      <div className="main" style={{ backgroundImage: `url(${portfolio.image})` }}></div>
                       <a className="dizme_tm_full_link" href="#" onClick={(e) => { e.preventDefault(); openModal(portfolio); }}></a>
                     </div>
                     <div className="details">
@@ -80,29 +49,6 @@ const PortfolioPage = () => {
                         <h3 className="title"><a href="#" onClick={(e) => { e.preventDefault(); openModal(portfolio); }}>{portfolio.title}</a></h3>
                       </div>
                       <p>{portfolio.description.replace(/<[^>]*>/g, "").substring(0, 60)}...</p>
-                    </div>
-                    {/* Hidden details */}
-                    <div className="news_hidden_details" style={{ display: "none" }}>
-                      <div className="news_popup_informations">
-                        <div className="text">
-                          <div dangerouslySetInnerHTML={{ __html: portfolio.description }} />
-                        </div>
-                        {/* Image Grid */}
-                        <div className="row mt-3 pt-3">
-                          <div className="col-12">
-                            <h5 className="mb-3">Preview Result</h5>
-                          </div>
-                          <div className="col-12">
-                            <div className="row">
-                              {portfolio.images.map((img, index) => (
-                                <div key={index} className="col-md-6 mb-3">
-                                  <img className="img-fluid rounded" alt={`Preview ${index + 1}`} src={fixImagePath(img)} />
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </li>
@@ -115,7 +61,7 @@ const PortfolioPage = () => {
       </div>
 
       {/* Modal */}
-      {isModalOpen && selectedPortfolio && (
+      {selectedPortfolio && (
         <div className="dizme_tm_modalbox opened" style={{ zIndex: 9999 }}>
           <div className="box_inner">
             <div className="close" onClick={closeModal}>
@@ -124,8 +70,7 @@ const PortfolioPage = () => {
             <div className="description_wrap">
               <div className="news_popup_informations">
                 <div className="image">
-                  <img src={fixImagePath(selectedPortfolio.image)} alt="" />
-                  <div className="main" data-img-url={fixImagePath(selectedPortfolio.image)} style={{ backgroundImage: `url(${fixImagePath(selectedPortfolio.image)})` }}></div>
+                  <div className="main" style={{ backgroundImage: `url(${selectedPortfolio.image})` }}></div>
                 </div>
                 <div className="details">
                   <h3>{selectedPortfolio.title}</h3>
@@ -135,20 +80,25 @@ const PortfolioPage = () => {
                   <div dangerouslySetInnerHTML={{ __html: selectedPortfolio.description }} />
                 </div>
                 {/* Image Grid */}
-                <div className="row mt-3 pt-3">
-                  <div className="col-12">
-                    <h5 className="mb-3">Preview Result</h5>
-                  </div>
-                  <div className="col-12">
-                    <div className="row">
+                {selectedPortfolio.images.length > 0 && (
+                  <div className="portfolio_preview">
+                    <h4 className="portfolio_preview_title">Preview Result</h4>
+                    <div className="portfolio_preview_grid">
                       {selectedPortfolio.images.map((img, index) => (
-                        <div key={index} className="col-md-6 mb-3">
-                          <img className="img-fluid rounded" alt={`Preview ${index + 1}`} src={fixImagePath(img)} />
-                        </div>
+                        <a
+                          key={index}
+                          className="portfolio_preview_item"
+                          href={img}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title={`${selectedPortfolio.title} - Preview ${index + 1}`}
+                        >
+                          <img alt={`${selectedPortfolio.title} preview ${index + 1}`} src={img} loading="lazy" decoding="async" />
+                        </a>
                       ))}
                     </div>
                   </div>
-                </div>
+                )}
               </div>
             </div>
           </div>

@@ -1,4 +1,218 @@
 /* Import CSS from frontend folder */
-@import '../public/frontend/css/plugins.css';
-@import '../public/frontend/css/dark.css';
-@import '../public/frontend/css/style.css';
+@import "../public/frontend/css/plugins.css";
+@import "../public/frontend/css/dark.css";
+@import "../public/frontend/css/style.css";
+@import "./styles/contact.css";
+
+/* ==========================================================================
+   Performance overrides
+   - Penyesuaian kecil agar perilaku JS legacy tidak lagi diperlukan
+   - Mengganti gambar duplikat (img + background) dengan satu background saja
+   ========================================================================== */
+
+/* Font ikon: subset 10 glyph yang benar-benar dipakai (aslinya 1636 glyph / 343KB).
+   Nama family sama ("fontello") supaya semua rule ikon di tema tetap berlaku. */
+@font-face {
+  font-family: "fontello";
+  src: url("/frontend/font/fontello-subset.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+/* Hero: beri warna dasar agar tidak ada kilatan putih sebelum gambar termuat */
+.dizme_tm_hero {
+  background-color: #2b2d33;
+}
+
+/* Card portfolio/blog: gambar sebelumnya dimuat 2x
+   (<img> transparan sebagai penentu tinggi + background CSS yang sama).
+   Semua thumbnail 1640x924 (16:9), jadi tinggi bisa ditentukan lewat rasio. */
+.dizme_tm_news ul li .image {
+  aspect-ratio: 1640 / 924;
+}
+
+.dizme_tm_news ul li .image img {
+  display: none;
+}
+
+/* Efek tilt (pengganti plugin jQuery .tilt) */
+.tilt-effect {
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .tilt-effect {
+    transition: none;
+    will-change: auto;
+  }
+}
+
+/* Facade peta: tombol pengganti iframe Google Maps sampai diklik */
+.map_placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 350px;
+  border: 0;
+  cursor: pointer;
+  color: #fff;
+  font-family: inherit;
+  background:
+    radial-gradient(ellipse at center, rgba(255, 107, 53, 0.12), transparent 60%),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    #34353a;
+  background-size: auto, 40px 40px, 40px 40px, auto;
+}
+
+.map_placeholder i {
+  font-size: 34px;
+  color: #ff6b35;
+}
+
+.map_placeholder span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.map_placeholder small {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.map_placeholder:hover small {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Background quote di Testimonials */
+.dizme_tm_testimonials .left_details .det_image,
+.dizme_tm_testimonials .right_details .det_image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Carousel quote: semua slide ditumpuk (tinggi = quote terpanjang, tanpa layout shift) */
+.dizme_tm_testimonials .quote_list {
+  display: grid;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dizme_tm_testimonials .quote_list > li {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.dizme_tm_testimonials .quote_list > li.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dizme_tm_testimonials .quote_dots {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.dizme_tm_testimonials .quote_dot {
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #f75023;
+  position: relative;
+  cursor: pointer;
+}
+
+.dizme_tm_testimonials .quote_dot::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 50%;
+  border: 2px solid #ffb324;
+  z-index: -1;
+  transition: inset 0.5s ease;
+}
+
+.dizme_tm_testimonials .quote_dot.active::before {
+  inset: -5px;
+}
+
+/* Jaga rasio asli gambar.
+   Atribut width/height di <img> + max-width/max-height di tema membuat
+   browser memaksa dua batas sekaligus, sehingga gambar gepeng/lonjong.
+   Dengan width/height auto, batas maksimum tetap berlaku tanpa merusak rasio. */
+.dizme_tm_header .logo img,
+.dizme_tm_hero .avatar img,
+.dizme_tm_about .left .image img,
+.dizme_tm_skills .right img {
+  width: auto;
+  height: auto;
+}
+
+/* ==========================================================================
+   Modal Portfolio
+   Bootstrap sudah tidak dimuat lagi, jadi grid "Preview Result" dibuat
+   sendiri di sini. Semua thumbnail portfolio berukuran 1640x924 (16:9).
+   ========================================================================== */
+
+/* Gambar utama modal: beri tinggi lewat rasio karena .main diposisikan absolut */
+.dizme_tm_modalbox .news_popup_informations .image {
+  aspect-ratio: 1640 / 924;
+}
+
+.portfolio_preview {
+  clear: both;
+  width: 100%;
+  padding-top: 10px;
+}
+
+.portfolio_preview_title {
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 0 0 16px;
+}
+
+.portfolio_preview_grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.portfolio_preview_item {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.portfolio_preview_item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.portfolio_preview_item:hover img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+  .portfolio_preview_grid {
+    grid-template-columns: 1fr;
+  }
+}

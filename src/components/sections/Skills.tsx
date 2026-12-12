@@ -54,7 +54,7 @@ const Skills = () => {
               </div>
             </div>
             <div className="right">
-              <img src="/frontend/img/skills/3.png" alt="" />
+              <img src="/frontend/img/skills/4.webp" alt="Code on monitors at a developer workspace" width={531} height={801} loading="lazy" decoding="async" />
             </div>
           </div>
         </div>

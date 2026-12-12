@@ -14,40 +14,15 @@ interface BlogItem {
 
 const BlogPage = () => {
   const [selectedBlog, setSelectedBlog] = useState<BlogItem | null>(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
   const blogs = blogData as BlogItem[];
 
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = 'Blog | Muhammad Izza Lutfi';
-
-    // Process images - call the same function as init.js
-    const $ = window.$;
-    if ($ && typeof (window as unknown as { dizme_tm_data_images?: () => void }).dizme_tm_data_images === 'function') {
-      (window as unknown as { dizme_tm_data_images: () => void }).dizme_tm_data_images();
-    } else if ($) {
-      $("*[data-img-url]").each(function(this: HTMLElement) {
-        const $el = $(this);
-        const url = $el.data("img-url");
-        if (url) {
-          $el.css("backgroundImage", "url(" + url + ")");
-        }
-      });
-    }
   }, []);
 
-  const openModal = (blog: BlogItem) => {
-    setSelectedBlog(blog);
-    setIsModalOpen(true);
-    window.$?.(".dizme_tm_modalbox").addClass("opened");
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-    setSelectedBlog(null);
-    window.$?.(".dizme_tm_modalbox").removeClass("opened");
-    window.$?.(".dizme_tm_modalbox .description_wrap").html("");
-  };
+  const openModal = (blog: BlogItem) => setSelectedBlog(blog);
+  const closeModal = () => setSelectedBlog(null);
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
@@ -68,8 +43,7 @@ const BlogPage = () => {
                 <li key={blog.id} className="wow fadeInUp" data-wow-duration="1s">
                   <div className="list_inner">
                     <div className="image">
-                      <img src={blog.image} alt={blog.title} />
-                      <div className="main" data-img-url={blog.image} style={{ backgroundImage: `url(${blog.image})` }}></div>
+                      <div className="main" style={{ backgroundImage: `url(${blog.image})` }}></div>
                       <a className="dizme_tm_full_link" href="#" onClick={(e) => { e.preventDefault(); openModal(blog); }}></a>
                     </div>
                     <div className="details">
@@ -78,14 +52,6 @@ const BlogPage = () => {
                         <h3 className="title"><a href="#" onClick={(e) => { e.preventDefault(); openModal(blog); }}>{blog.title}</a></h3>
                       </div>
                       <p>{formatDate(blog.date)}</p>
-                    </div>
-                    {/* Hidden details */}
-                    <div className="news_hidden_details" style={{ display: "none" }}>
-                      <div className="news_popup_informations">
-                        <div className="text">
-                          <div dangerouslySetInnerHTML={{ __html: blog.description }} />
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </li>
@@ -98,7 +64,7 @@ const BlogPage = () => {
       </div>
 
       {/* Modal */}
-      {isModalOpen && selectedBlog && (
+      {selectedBlog && (
         <div className="dizme_tm_modalbox opened" style={{ zIndex: 9999 }}>
           <div className="box_inner">
             <div className="close" onClick={closeModal}>
@@ -107,8 +73,7 @@ const BlogPage = () => {
             <div className="description_wrap">
               <div className="news_popup_informations">
                 <div className="image">
-                  <img src={selectedBlog.image} alt="" />
-                  <div className="main" data-img-url={selectedBlog.image} style={{ backgroundImage: `url(${selectedBlog.image})` }}></div>
+                  <div className="main" style={{ backgroundImage: `url(${selectedBlog.image})` }}></div>
                 </div>
                 <div className="details">
                   <h3>{selectedBlog.title}</h3>

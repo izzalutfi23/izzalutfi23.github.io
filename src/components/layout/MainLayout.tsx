@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useLocation } from "react-router-dom";
 import Header from "./Header";
 import MobileMenu from "./MobileMenu";
@@ -8,121 +8,137 @@ interface MainLayoutProps {
   children: ReactNode;
 }
 
+const SECTION_IDS = ["home", "about", "portfolio", "service", "contact"];
+
 const MainLayout = ({ children }: MainLayoutProps) => {
   const location = useLocation();
   const isPortfolioOrBlog =
     location.pathname === "/portfolio" || location.pathname === "/blog";
+  const [activeSection, setActiveSection] = useState("home");
 
+  // Scroll ke section untuk link berbentuk "/#about" (pengganti jQuery anchor)
   useEffect(() => {
-    let cancelled = false;
+    const hash = location.hash.replace("#", "");
+    if (!hash) return;
 
-    const loadScript = (src: string): Promise<void> => {
-      return new Promise((resolve, reject) => {
-        const existingScript = document.querySelector<HTMLScriptElement>(
-          `script[src="${src}"]`,
-        );
+    const el = document.getElementById(hash);
+    if (el) {
+      // Tunggu satu frame supaya layout halaman sudah selesai dirender
+      requestAnimationFrame(() => el.scrollIntoView({ behavior: "smooth", block: "start" }));
+    }
+  }, [location.hash, location.pathname]);
 
-        if (existingScript?.dataset.loaded === "true") {
-          resolve();
-          return;
+  // Sorot menu sesuai section yang sedang terlihat
+  useEffect(() => {
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const offset = window.scrollY + window.innerHeight * 0.35;
+        let current = "home";
+        for (const id of SECTION_IDS) {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= offset) current = id;
         }
-
-        const script = existingScript ?? document.createElement("script");
-
-        const handleLoad = () => {
-          script.dataset.loaded = "true";
-          resolve();
-        };
-
-        const handleError = () => {
-          reject(new Error(`Gagal memuat script: ${src}`));
-        };
-
-        script.addEventListener("load", handleLoad, { once: true });
-        script.addEventListener("error", handleError, { once: true });
-
-        if (!existingScript) {
-          script.src = src;
-          script.async = false;
-          document.body.appendChild(script);
-        }
+        setActiveSection(current);
       });
     };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [location.pathname]);
 
-    const initialize = async () => {
-      try {
-        await loadScript("/frontend/js/plugins.js");
-        await loadScript("/frontend/js/init.js");
+  useEffect(() => {
+    const line = document.querySelector<HTMLElement>(".progressbar .line");
 
-        if (cancelled) return;
+    const onScroll = () => {
+      const winScroll = window.scrollY;
+      const height = document.documentElement.scrollHeight - window.innerHeight;
+      const menu = document.querySelector(".dizme_tm_header");
+      const progress = document.querySelector(".progressbar");
+      const inside = winScroll >= 100;
 
-        const $ = window.$;
+      menu?.classList.toggle("animate", inside);
+      progress?.classList.toggle("animate", inside);
 
-        if ($) {
-          $("[data-img-url]").each(function (this: JQuery, _index: number, _element: Element) {
-            const element = $(this as unknown as Element);
-            const url = element.data("img-url");
+      // Progress bar terisi sesuai posisi scroll
+      if (line) {
+        line.style.height = `${Math.min(100, (winScroll / Math.max(1, height)) * 100)}%`;
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 
-            if (url) {
-              element.css("backgroundImage", `url("${url}")`);
-            }
-          });
-        }
+    // CTA "to top" pada progress bar
+    const progressLink = document.querySelector<HTMLAnchorElement>(".progressbar a");
+    const onToTop = (e: Event) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    progressLink?.addEventListener("click", onToTop);
 
-        const preloader = document.getElementById("preloader");
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      progressLink?.removeEventListener("click", onToTop);
+    };
+  }, [location.pathname]);
 
-        if (preloader) {
-          window.setTimeout(() => {
-            if (!cancelled) {
-              preloader.classList.add("preloaded");
+  // Cursor khusus (hanya perangkat dengan mouse)
+  useEffect(() => {
+    const canHover =
+      window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!canHover) return;
 
-              window.setTimeout(() => {
-                if (!cancelled) {
-                  preloader.remove();
-                }
-              }, 1200);
-            }
-          }, 300);
-        }
-      } catch (error) {
-        console.error(error);
-        document.getElementById("preloader")?.remove();
+    const inner = document.querySelector<HTMLElement>(".cursor-inner");
+    const outer = document.querySelector<HTMLElement>(".cursor-outer");
+    if (!inner || !outer) return;
+
+    const onMove = (e: MouseEvent) => {
+      const transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      inner.style.transform = transform;
+      outer.style.transform = transform;
+    };
+    const onOver = (e: MouseEvent) => {
+      const target = e.target as HTMLElement;
+      if (target.closest("a, button, .cursor-pointer, input, textarea")) {
+        inner.classList.add("cursor-hover");
+        outer.classList.add("cursor-hover");
+      }
+    };
+    const onOut = (e: MouseEvent) => {
+      const target = e.target as HTMLElement;
+      if (target.closest("a, button, .cursor-pointer, input, textarea")) {
+        inner.classList.remove("cursor-hover");
+        outer.classList.remove("cursor-hover");
       }
     };
 
-    initialize();
+    inner.style.visibility = "visible";
+    outer.style.visibility = "visible";
+    window.addEventListener("mousemove", onMove, { passive: true });
+    document.body.addEventListener("mouseover", onOver);
+    document.body.addEventListener("mouseout", onOut);
 
     return () => {
-      cancelled = true;
+      window.removeEventListener("mousemove", onMove);
+      document.body.removeEventListener("mouseover", onOver);
+      document.body.removeEventListener("mouseout", onOut);
     };
   }, []);
 
   return (
     <>
-      {/* Preloader */}
-      <div id="preloader">
-        <div className="loader_line"></div>
-      </div>
-
-      {/* Modal Box */}
-      <div className="dizme_tm_modalbox">
-        <div className="box_inner">
-          <div className="close">
-            <a href="#">
-              <i className="icon-cancel"></i>
-            </a>
-          </div>
-          <div className="description_wrap"></div>
-        </div>
-      </div>
-
       {/* Main Wrapper */}
       <div className="dizme_tm_all_wrap" data-magic-cursor="show">
         {/* Mobile Menu */}
-        <MobileMenu isPortfolioOrBlog={isPortfolioOrBlog} />
+        <MobileMenu activeSection={isPortfolioOrBlog ? "portfolio" : activeSection} />
 
         {/* Header */}
-        <Header isPortfolioOrBlog={isPortfolioOrBlog} />
+        <Header activeSection={isPortfolioOrBlog ? "portfolio" : activeSection} />
 
         {/* Content */}
         {children}

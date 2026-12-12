@@ -60,7 +60,7 @@ const About = () => {
           <div className="wrapper">
             <div className="left">
               <div className="image">
-                <img src="/frontend/img/about/2.jpg" alt="" />
+                <img src="/frontend/img/about/3.jpg" alt="Software engineers collaborating on a project" width={691} height={681} loading="lazy" decoding="async" />
                 <div className="numbers year">
                   <div className="wrapper">
                     <h3>
@@ -81,11 +81,11 @@ const About = () => {
             </div>
             <div className="right">
               <div className="title wow fadeInUp" data-wow-duration="1s">
-                <span>I'm a Software Enginer</span>
+                <span>I'm a Software Engineer</span>
                 <h3>Innovating Through Code, Passionately</h3>
               </div>
               <div className="text wow fadeInUp" data-wow-duration="1s">
-                <p>Hello there! I'm a software enginer, and I'm very passionate and dedicated to my work. With 5 years experience as a professional software enginer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the process, from discussion and collaboration.</p>
+                <p>Hello there! I'm a software engineer, and I'm very passionate and dedicated to my work. With 5 years experience as a professional software engineer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the process, from discussion and collaboration.</p>
               </div>
               <div className="dizme_tm_button wow fadeInUp" data-wow-duration="1s">
                 <a className="anchor" href="#contact"><span>Hire Me</span></a>

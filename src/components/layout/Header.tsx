@@ -1,19 +1,18 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 interface HeaderProps {
-  isPortfolioOrBlog: boolean;
+  activeSection: string;
 }
 
-const Header = ({ isPortfolioOrBlog }: HeaderProps) => {
-  const location = useLocation();
-
+const Header = ({ activeSection }: HeaderProps) => {
+  const navigate = useNavigate();
   const navItems = [
-    { label: "Home", href: "/#" },
-    { label: "About", href: "/#about" },
-    { label: "Portfolio", href: "/#portfolio" },
-    { label: "Service", href: "/#service" },
+    { label: "Home", href: "/", section: "home" },
+    { label: "About", href: "/#about", section: "about" },
+    { label: "Portfolio", href: "/#portfolio", section: "portfolio" },
+    { label: "Service", href: "/#service", section: "service" },
     // { label: "Blog", href: "/#blog" },
-    { label: "Contact", href: "/#contact" },
+    { label: "Contact", href: "/#contact", section: "contact" },
   ];
 
   return (
@@ -22,7 +21,7 @@ const Header = ({ isPortfolioOrBlog }: HeaderProps) => {
         <div className="inner">
           <div className="logo">
             <Link to="/">
-              <img src="/frontend/img/logo/logoq.webp" alt="" />
+              <img src="/frontend/img/logo/logoq.webp" alt="ItsZa logo" width={1822} height={609} fetchPriority="high" />
             </Link>
           </div>
           <div className="menu">
@@ -30,13 +29,21 @@ const Header = ({ isPortfolioOrBlog }: HeaderProps) => {
               {navItems.map((item) => (
                 <li
                   key={item.href}
-                  className={`
-                    ${!isPortfolioOrBlog && item.href === "/" ? "current" : ""}
-                    ${item.href === "/portfolio" && location.pathname === "/portfolio" ? "current" : ""}
-                    ${item.href === "/blog" && location.pathname === "/blog" ? "current" : ""}
-                  `}
+                  className={activeSection === item.section ? "current" : ""}
                 >
-                  <Link to={item.href}>{item.label}</Link>
+                  <Link
+                    to={item.href}
+                    onClick={(e) => {
+                      // "Home" saat sudah di beranda: gulir ke atas, bukan no-op
+                      if (item.section === "home") {
+                        e.preventDefault();
+                        window.scrollTo({ top: 0, behavior: "smooth" });
+                        navigate("/");
+                      }
+                    }}
+                  >
+                    {item.label}
+                  </Link>
                 </li>
               ))}
               <li className="download_cv">
@@ -44,7 +51,6 @@ const Header = ({ isPortfolioOrBlog }: HeaderProps) => {
                   href="/cv/Muhammad_Izza_Lutfi.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => window.open('/cv/Muhammad_Izza_Lutfi.pdf', '_blank')}
                   style={{ pointerEvents: 'auto', cursor: 'pointer' }}
                 >
                   <span>Download CV</span>

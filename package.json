@@ -11,21 +11,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@types/jquery": "^4.0.1",
-    "jquery": "^4.0.0",
-    "jquery-ui-bundle": "^1.12.1-migrate",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.4",
-    "react-slick": "^0.31.0",
-    "slick-carousel": "^2.0.0"
+    "react-router-dom": "^7.18.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
-    "@types/slick-carousel": "^1.6.40",
     "@vitejs/plugin-react": "^6.1.1",
     "eslint": "^10.10.0",
     "eslint-plugin-react-hooks": "^7.1.1",

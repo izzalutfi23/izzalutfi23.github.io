@@ -1,3 +1,5 @@
+import TiltEffect from "../ui/TiltEffect";
+
 const Service = () => {
   const services = [
     {
@@ -44,10 +46,10 @@ const Service = () => {
                   data-wow-duration="1s"
                   data-wow-delay={index % 2 === 1 ? '0.2s' : '0s'}
                 >
-                  <div className="list_inner tilt-effect">
+                  <TiltEffect className="list_inner">
                     <span className="icon">
-                      <img className="svg" src={`/frontend/img/svg/service/${service.icon}`} alt="" />
-                      <img className="back" src={`/frontend/img/brushes/service/dark/${service.brush}`} alt="" />
+                      <img className="svg" src={`/frontend/img/svg/service/${service.icon}`} alt="" loading="lazy" decoding="async" />
+                      <img className="back" src={`/frontend/img/brushes/service/dark/${service.brush}`} alt="" loading="lazy" decoding="async" />
                     </span>
                     <div className="title">
                       <h3>{service.title}</h3>
@@ -55,7 +57,7 @@ const Service = () => {
                     <div className="text">
                       <p>{service.description}</p>
                     </div>
-                  </div>
+                  </TiltEffect>
                 </li>
               ))}
             </ul>

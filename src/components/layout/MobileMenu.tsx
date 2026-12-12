@@ -1,11 +1,12 @@
 import { useState, useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 interface MobileMenuProps {
-  isPortfolioOrBlog: boolean;
+  activeSection: string;
 }
 
-const MobileMenu = ({ isPortfolioOrBlog }: MobileMenuProps) => {
+const MobileMenu = ({ activeSection }: MobileMenuProps) => {
+  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
 
@@ -47,15 +48,12 @@ const MobileMenu = ({ isPortfolioOrBlog }: MobileMenuProps) => {
   };
 
   const navItems = [
-    { label: "Home", href: "/" },
-    { label: "About", href: isPortfolioOrBlog ? "/#about" : "#about" },
-    {
-      label: "Portfolio",
-      href: isPortfolioOrBlog ? "/portfolio" : "#portfolio",
-    },
-    { label: "Service", href: isPortfolioOrBlog ? "/#service" : "#service" },
-    // { label: "Blog", href: isPortfolioOrBlog ? "/blog" : "#blog" },
-    { label: "Contact", href: isPortfolioOrBlog ? "/#contact" : "#contact" },
+    { label: "Home", href: "/", section: "home" },
+    { label: "About", href: "/#about", section: "about" },
+    { label: "Portfolio", href: "/#portfolio", section: "portfolio" },
+    { label: "Service", href: "/#service", section: "service" },
+    // { label: "Blog", href: "/#blog", section: "blog" },
+    { label: "Contact", href: "/#contact", section: "contact" },
   ];
 
   return (
@@ -91,10 +89,22 @@ const MobileMenu = ({ isPortfolioOrBlog }: MobileMenuProps) => {
         }}
       >
         <div className="dropdown_inner">
-          <ul className="anchor_nav">
-            {navItems.map((item, index) => (
-              <li key={item.href} className={index === 0 ? "current" : ""}>
-                <Link to={item.href} onClick={closeMenu}>{item.label}</Link>
+          <ul className="anchor_nav" key={activeSection}>
+            {navItems.map((item) => (
+              <li key={item.href} className={activeSection === item.section ? "current" : ""}>
+                <Link
+                  to={item.href}
+                  onClick={(e) => {
+                    closeMenu();
+                    if (item.section === "home") {
+                      e.preventDefault();
+                      window.scrollTo({ top: 0, behavior: "smooth" });
+                      navigate("/");
+                    }
+                  }}
+                >
+                  {item.label}
+                </Link>
               </li>
             ))}
             <li className="download_cv">
