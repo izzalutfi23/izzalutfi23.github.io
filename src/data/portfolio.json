@@ -1,5 +1,161 @@
 [
   {
+    "id": "2d12c5e1-1b00-4773-ac5d-29eec054c087",
+    "title": "SakuPos (Aplikasi Point of Sale)",
+    "slug": "sakupos",
+    "category": "Web Application",
+    "description": "<p>SakuPos adalah aplikasi SaaS Point of Sale (POS) berbasis web yang membantu pemilik usaha retail, minimarket, grosir, hingga kafe mengelola operasional penjualan dalam satu platform terintegrasi. Kasir dapat memproses transaksi dengan cepat — memilih produk, menerapkan promo, dan menyelesaikan pembayaran — sementara stok, harga, dan data pelanggan tersimpan rapi dan tersinkron di setiap cabang.</p>\n\n<p>Selain transaksi harian, sistem ini menyediakan dashboard performa bisnis, laporan penjualan, produk, stok, dan laba, pengelolaan inventori dengan peringatan stok rendah serta mutasi antar cabang, sampai pengaturan karyawan dan hak akses per peran. Seluruh halaman responsif, sehingga pemilik usaha bisa memantau toko langsung dari ponsel.</p>\n\n<p>Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Kasir (POS) &amp; keranjang transaksi</li>\n\t<li>Manajemen produk, kategori, satuan, dan varian</li>\n\t<li>Inventori: stok, mutasi, penyesuaian, transfer, dan stock opname</li>\n\t<li>Pembelian dan pengeluaran</li>\n\t<li>Promo &amp; diskon</li>\n\t<li>Manajemen cabang multi-lokasi</li>\n\t<li>Karyawan, peran, dan hak akses</li>\n\t<li>Pelanggan &amp; supplier</li>\n\t<li>Dashboard dan laporan penjualan, produk, stok, serta laba</li>\n\t<li>Langganan &amp; billing</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/SakuPos/home.webp",
+    "images": [
+      "/portfolio/SakuPos/details/1-dashboard.webp",
+      "/portfolio/SakuPos/details/2-kasir-pos.webp",
+      "/portfolio/SakuPos/details/3-inventori.webp",
+      "/portfolio/SakuPos/details/4-laporan-penjualan.webp",
+      "/portfolio/SakuPos/details/5-produk.webp",
+      "/portfolio/SakuPos/details/6-penjualan.webp",
+      "/portfolio/SakuPos/details/7-mobile-kasir-pos.webp",
+      "/portfolio/SakuPos/details/8-mobile-keranjang.webp",
+      "/portfolio/SakuPos/details/9-mobile-dashboard.webp",
+      "/portfolio/SakuPos/details/10-mobile-cabang.webp"
+    ],
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T00:00:00.000000Z"
+  },
+  {
+    "id": "17f428cb-c9a0-4615-a172-377ec5d2ccd3",
+    "title": "SIAKU (Sistem Informasi Akademik UMKU)",
+    "slug": "siaku",
+    "category": "Web Application",
+    "description": "<p>SIAKU (Sistem Informasi Akademik Universitas Muhammadiyah Kudus) adalah aplikasi web yang menyatukan seluruh proses akademik kampus dalam satu pintu — dari penyusunan KRS, penjadwalan kuliah, pengelolaan nilai, sampai yudisium, wisuda, dan tracer study. Admin akademik, dosen, dan pengelola program studi bekerja pada satu sumber data yang sama, dengan periode semester yang dapat dipilih sesuai kebutuhan pelaporan.</p>\n\n<p>Halaman dashboard statistik merangkum kondisi akademik secara ringkas: jumlah mahasiswa aktif dan mahasiswa baru, progres pengisian KRS, sebaran status mahasiswa, jumlah mahasiswa per program studi dan angkatan, serta ringkasan kinerja dosen meliputi rasio dosen–mahasiswa, Tridharma, dan jabatan fungsional. Data master dan transaksi disajikan dalam tabel yang dapat difilter, diurutkan, dan diekspor, lengkap dengan status sinkronisasi ke Neofeeder, SIBER, dan layanan pendukung lainnya.</p>\n\n<p>Sistem ini juga dilengkapi modul OBE (Outcome-Based Education) untuk menyusun profil lulusan, CPL, CPMK, hingga pemetaannya, serta rekap pengisian per program studi. Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Dashboard statistik mahasiswa dan dosen</li>\n\t<li>Manajemen mahasiswa, aktivitas kuliah, lulus/drop out</li>\n\t<li>Jadwal kuliah, paket study, KRS, dan KHS</li>\n\t<li>Rekapitulasi presensi, jurnal kuliah, nilai, IPK, perwalian, magang, dan SKPI</li>\n\t<li>Manajemen dosen, dosen wali, Tridharma, dan statistik dosen</li>\n\t<li>Jadwal ujian dan tugas akhir</li>\n\t<li>Wisuda: verifikasi, daftar hadir, pengambilan toga, dan pendamping</li>\n\t<li>Persuratan: surat aktif mahasiswa dan izin penelitian</li>\n\t<li>OBE: profil lulusan, CPL, CPMK, pemetaan, bahan kajian, dan tracer study</li>\n\t<li>Master data: fakultas, prodi, kurikulum, mata kuliah, ruang, kelas, dan periode</li>\n\t<li>Sinkronisasi Neofeeder, SIBER, dan TOEFL serta import/export Excel</li>\n\t<li>Manajemen admin, grup, dan hak akses</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/SIAKU/home.webp",
+    "images": [
+      "/portfolio/SIAKU/details/1-dashboard.webp",
+      "/portfolio/SIAKU/details/2-prodi.webp",
+      "/portfolio/SIAKU/details/3-dosen.webp",
+      "/portfolio/SIAKU/details/4-tabel-jadwal.webp",
+      "/portfolio/SIAKU/details/5-tabel-mahasiswa.webp",
+      "/portfolio/SIAKU/details/6-tabel-rekap-mahasiswa.webp",
+      "/portfolio/SIAKU/details/7-tabel-total-krs.webp"
+    ],
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T00:00:00.000000Z"
+  },
+  {
+    "id": "1ac772fa-616e-4f40-afe9-db16db0a81c9",
+    "title": "EV Charging Station SSKTAMA",
+    "slug": "ev-charging-station-ssktama",
+    "category": "Mobile App",
+    "description": "<p>Sistem pengisian daya kendaraan listrik (EV) melalui stasiun pengisian daya merupakan bagian penting dari infrastruktur kendaraan listrik. Dengan menggunakan aplikasi ini pengguna akan lebih mudah memantau berapa energy yang akan digunakan dan berapa biaya yang dikeluarkan. Berikut adalah beberapa komponen utama dalam sistem stasiun pengisian daya kendaraan listrik (EV charging station):</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Pengisian Daya (Charging)</li>\n\t<li>Pengendali (Controller)</li>\n\t<li>Sistem Manajemen Energi</li>\n\t<li>Otentikasi dan Pembayaran</li>\n\t<li>History</li>\n\t<li>Company Management</li>\n\t<li>Report</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/EV-Charging-Station-SSKTAMA/image-title.webp",
+    "images": [
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/1-splace-screen.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/2-property.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/3-profile.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/4-charging.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/5-report.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/6-proccess.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/7-dashboard.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/8-company.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/9-proce.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/9a-installation.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/9b-statistic.webp",
+      "/portfolio/EV-Charging-Station-SSKTAMA/details/9c-support-ticket.webp"
+    ],
+    "date": "2024-02-20",
+    "created_at": "2024-02-20T15:45:16.000000Z"
+  },
+  {
+    "id": "19f5f371-3fe8-45cf-a820-31618a98c3a6",
+    "title": "Portal Dosen UMKU",
+    "slug": "portal-dosen",
+    "category": "Web Application",
+    "description": "<p>Portal Dosen Universitas Muhammadiyah Kudus adalah aplikasi web yang menjadi ruang kerja dosen untuk menjalankan perkuliahan, perwalian, dan kegiatan akademik lainnya dalam satu dasbor. Dibangun di atas Laravel dengan antarmuka Metronic, portal ini menyatukan pekerjaan mengajar, penelitian, publikasi, dan pengabdian yang biasanya tercatat di berkas terpisah menjadi satu tempat yang bisa diakses kapan saja.</p>\n\n<p>Halaman beranda menyambut dosen dengan jadwal mengajar hari ini, kartu akses cepat ke perkuliahan dan bimbingan, unduhan dokumen akademik, serta pengumuman kampus. Menu Akademik memuat Jadwal Mengajar Saya lengkap dengan jumlah kelas dan SKS yang diampu, status presensi dan jurnal tiap pertemuan, serta akses penilaian, di samping jadwal mengajar mingguan, perwalian mahasiswa beserta persetujuan KRS, dan ringkasan profil yang menampilkan data kepegawaian, jabatan fungsional, angka kredit (KUM), dan aktivitas terbaru.</p>\n\n<p>Portal ini juga dilengkapi menu Penelitian dan Pengabdian yang mencatat kegiatan beserta skema dan sumber dananya, serta modul OBE (Outcome-Based Education) yang menghubungkan dosen dengan Mata Kuliah Saya untuk memantau progres RPS, RPP, dan asesmen tiap kelas. Di dalam OBE, dosen bisa membuka identitas mata kuliah, menyusun rencana asesmen per Sub-CPMK, merancang rencana tugas, memantau ketercapaian CPL dan CPMK per kelas, hingga melihat pratinjau RPS siap cetak. Modul LMS melengkapi alur ini sebagai tempat dosen menyusun pertemuan serta bahan ajar. Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Beranda: kartu akses cepat, jadwal mengajar hari ini, informasi dokumen, dan pengumuman</li>\n\t<li>Jadwal Mengajar Saya: kelas diampu, SKS, status presensi dan jurnal, serta penilaian</li>\n\t<li>Jadwal mengajar mingguan dengan mata kuliah, kelas, tim pengajar, dan ruang</li>\n\t<li>Perwalian: daftar mahasiswa bimbingan dan persetujuan KRS</li>\n\t<li>Ringkasan profil: data kepegawaian, jabatan fungsional, KUM, dan aktivitas terbaru</li>\n\t<li>Publikasi ilmiah dengan peringkat SINTA dan Scopus</li>\n\t<li>Penelitian dan pengabdian masyarakat: skema, sumber dana, dan periode</li>\n\t<li>OBE: Mata Kuliah Saya dengan progres RPS, RPP, dan asesmen</li>\n\t<li>RPS: identitas mata kuliah, CPMK, KAD (Sub-CPMK), penilaian, pertemuan, dan materi</li>\n\t<li>Asesmen: rencana asesmen per Sub-CPMK, rencana tugas, dan pertanyaan</li>\n\t<li>Ketercapaian CPL &amp; CPMK per kelas beserta catatan kelengkapan data</li>\n\t<li>Preview dan cetak dokumen RPS</li>\n\t<li>LMS: ikhtisar kursus dan daftar pertemuan</li>\n</ul>",
+    "image": "/portfolio/Portal-Dosen-UMKU/home.webp",
+    "images": [
+      "/portfolio/Portal-Dosen-UMKU/details/1-home.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/2-perkuliahan.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/3-jadwal-mengajar.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/4-perwalian.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/5-profile-ringkasan.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/6-publikasi.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/7-penelitian.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/8-pengabdian.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/9-mk-saya.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/10-rps-identitas.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/11-asesmen.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/12-rencana-tugas.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/13-ketercapaian-cpl.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/14-preview-rps.webp",
+      "/portfolio/Portal-Dosen-UMKU/details/15-lms.webp"
+    ],
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T00:00:00.000000Z"
+  },
+  {
+    "id": "ddd47bdf-1ab5-4cff-aab0-3a19208d9f44",
+    "title": "Mark Order System",
+    "slug": "mark-order",
+    "category": "Web Application",
+    "description": "<p>Mark Order System adalah aplikasi manajemen operasional untuk bisnis car wrapping, PPF, dan coating. Mulai dari order kendaraan, konfirmasi, penjadwalan job di cabang, pembayaran, hingga maintenance dan klaim garansi, semuanya tercatat dalam satu alur yang bisa dipantau tim sales, QC, dan gudang.</p>\n\n<p>Dashboard menampilkan order baru, repeat order, pertumbuhan, dan tren revenue harian maupun bulanan. Modul QC dan komplain membantu tim mencatat investigasi, mengukur kerugian, dan menindaklanjuti perbaikan sampai tuntas. Di sisi gudang, stok material (roll dan meter) dikelola lewat stock in, transfer antar cabang, penyesuaian, dan log pemakaian per material sehingga sisa stok selalu terlihat. Aplikasi juga dilengkapi inbox survei pelanggan, voucher, Whatsapp sales, role permission, serta 3D visualizer untuk preview wrapping.</p>\n\n<p>Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Dashboard order, customer, revenue, dan monthly sales</li>\n\t<li>Car order: list, create, pending, special case, dan tracking status</li>\n\t<li>Konfirmasi order, job, pembayaran, dan maintenance</li>\n\t<li>QC komplain, data komplain, dan klaim garansi</li>\n\t<li>Warehouse: stock in, distribusi antar cabang, adjustment, dan log material</li>\n\t<li>Inbox survei pelanggan dan inbox voucher</li>\n\t<li>Voucher dan Whatsapp sales</li>\n\t<li>3D visualizer wrapping</li>\n\t<li>Ads, content ideas, dan recruitment</li>\n\t<li>User, role, dan permission</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/Mark-Order-System/home.webp",
+    "images": [
+      "/portfolio/Mark-Order-System/details/1-dashboard.webp",
+      "/portfolio/Mark-Order-System/details/2-car-order.webp",
+      "/portfolio/Mark-Order-System/details/3-car-order-create.webp",
+      "/portfolio/Mark-Order-System/details/4-qc-complaints.webp",
+      "/portfolio/Mark-Order-System/details/5-complaints.webp",
+      "/portfolio/Mark-Order-System/details/6-inbox.webp",
+      "/portfolio/Mark-Order-System/details/7-warehouse-stock-in.webp",
+      "/portfolio/Mark-Order-System/details/8-warehouse-stock-in-create.webp",
+      "/portfolio/Mark-Order-System/details/9-warehouse-distribution.webp",
+      "/portfolio/Mark-Order-System/details/10-warehouse-distribution-edit.webp",
+      "/portfolio/Mark-Order-System/details/11-warehouse-log.webp"
+    ],
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T00:00:00.000000Z"
+  },
+  {
+    "id": "17202e6d-e390-4b45-9b83-16223109b718",
+    "title": "OnGuard — Warehouse & Inventory System",
+    "slug": "onguard",
+    "category": "Web Application",
+    "description": "<p>OnGuard adalah platform admin terpadu untuk bisnis retail dashcam dan layanan instalasi kendaraan. Satu dashboard menangani katalog produk dan brand, stok gudang, distribusi antar cabang, penyesuaian stok, pesanan dari berbagai marketplace, penjadwalan pemasangan di workshop, garansi, hingga retur dan pengembalian dana.</p>\n\n<p>Alur pesanan dipantau dari status menunggu pembayaran sampai terkirim dan selesai dipasang, lengkap dengan installation task, shipping task, packaging, dan special case. Setiap transaksi tercatat per cabang dan per teknisi, sehingga pemilik usaha bisa melihat performa penjualan, stok rendah, serta nilai transaksi berjalan secara real-time. Modul konten (halaman, artikel, live stream, ulasan, kupon) dan manajemen pengguna dengan hak akses per peran membuat operasional toko online dan offline tetap dalam satu sistem.</p>\n\n<p>Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Dashboard penjualan, pesanan, dan pengguna</li>\n\t<li>Manajemen produk, kategori, brand, dan banner</li>\n\t<li>Stock in, distribusi antar cabang, dan penyesuaian stok</li>\n\t<li>Pesanan multi-marketplace dengan status bertahap</li>\n\t<li>Installation task, packaging, dan shipping task</li>\n\t<li>Garansi, retur, dan pengembalian dana</li>\n\t<li>Manajemen cabang dan workshop</li>\n\t<li>Ulasan, live stream, halaman, artikel, dan komentar</li>\n\t<li>Kupon dan pengaturan umum</li>\n\t<li>Pengguna, peran, dan hak akses</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/OnGuard/home.webp",
+    "images": [
+      "/portfolio/OnGuard/details/1-dashboard.webp",
+      "/portfolio/OnGuard/details/2-product.webp",
+      "/portfolio/OnGuard/details/3-stock-in.webp",
+      "/portfolio/OnGuard/details/4-distribution.webp",
+      "/portfolio/OnGuard/details/5-distribution-detail.webp",
+      "/portfolio/OnGuard/details/6-stock-adjustments.webp",
+      "/portfolio/OnGuard/details/7-stock-adjustment-detail.webp",
+      "/portfolio/OnGuard/details/8-order.webp",
+      "/portfolio/OnGuard/details/9-order-detail.webp",
+      "/portfolio/OnGuard/details/10-return-detail.webp"
+    ],
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T00:00:00.000000Z"
+  },
+  {
+    "id": "ddad19bd-0b53-45ab-bec0-73a5c4537687",
+    "title": "Portal Mahasiswa UMKU",
+    "slug": "portal-mahasiswa",
+    "category": "Web Application",
+    "description": "<p>Portal Mahasiswa Universitas Muhammadiyah Kudus adalah aplikasi web yang menjadi pintu utama mahasiswa untuk mengurus seluruh keperluan akademik dan administrasi selama menempuh studi. Dibangun di atas Laravel dengan antarmuka Metronic, portal ini menyatukan layanan yang biasanya tersebar di banyak formulir dan loket menjadi satu dasbor yang bisa diakses kapan saja.</p>\n\n<p>Halaman beranda menyambut mahasiswa dengan informasi yang paling dibutuhkan saat itu: banner jadwal yudisium, ringkasan kuliah hari ini, unduhan dokumen penting seperti Pedoman Tugas Akhir dan Panduan Portal Mahasiswa, serta pengumuman kampus. Menu Akademik memuat jadwal kuliah per minggu, KRS semester aktif lengkap dengan jumlah SKS dan tombol unggah, unduh, serta cetak, KHS, transkrip akademik seluruh semester, magang, jadwal ujian, perwalian, dan SKPI. Menu Tagihan menyajikan riwayat pembayaran dengan status Virtual Account dan pelunasan tiap tagihan, disertai panduan tata cara pembayaran.</p>\n\n<p>Portal ini juga dilengkapi modul OBE (Outcome-Based Education) yang menghubungkan mahasiswa dengan assessment per mata kuliah dan LMS tempat dosen menyusun pertemuan serta bahan ajar. Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Beranda: banner yudisium, kuliah hari ini, informasi dokumen, dan pengumuman</li>\n\t<li>Jadwal kuliah mingguan dengan dosen, kelas, dan ruang</li>\n\t<li>KRS: pengisian, unggah, unduh, dan cetak KRS</li>\n\t<li>KHS dan transkrip akademik dengan nilai angka, huruf, dan mutu</li>\n\t<li>Riwayat pembayaran dan status Virtual Account</li>\n\t<li>Tugas akhir, wisuda, dan persuratan</li>\n\t<li>Perwalian, magang, jadwal ujian, dan SKPI</li>\n\t<li>OBE: assessment per mata kuliah dan LMS dengan daftar pertemuan</li>\n\t<li>Biodata mahasiswa dan pengaturan akun</li>\n</ul>",
+    "image": "/portfolio/Portal-Mahasiswa-UMKU/home.webp",
+    "images": [
+      "/portfolio/Portal-Mahasiswa-UMKU/details/1-home.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/2-krs.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/3-jadwal-kuliah.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/4-transkrip.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/5-riwayat-pembayaran.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/6-obe-assessment.webp",
+      "/portfolio/Portal-Mahasiswa-UMKU/details/7-obe-lms.webp"
+    ],
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T00:00:00.000000Z"
+  },
+  {
     "id": "ccc9e70b-dca4-4c11-ad1d-6ddc95ad7970",
     "title": "Asta Computer Vision",
     "slug": "asta-computer-vision",
@@ -50,30 +206,6 @@
     ],
     "date": "2024-02-25",
     "created_at": "2023-11-01T08:06:53.000000Z"
-  },
-  {
-    "id": "1ac772fa-616e-4f40-afe9-db16db0a81c9",
-    "title": "EV Charging Station SSKTAMA",
-    "slug": "ev-charging-station-ssktama",
-    "category": "Mobile App",
-    "description": "<p>Sistem pengisian daya kendaraan listrik (EV) melalui stasiun pengisian daya merupakan bagian penting dari infrastruktur kendaraan listrik. Dengan menggunakan aplikasi ini pengguna akan lebih mudah memantau berapa energy yang akan digunakan dan berapa biaya yang dikeluarkan. Berikut adalah beberapa komponen utama dalam sistem stasiun pengisian daya kendaraan listrik (EV charging station):</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Pengisian Daya (Charging)</li>\n\t<li>Pengendali (Controller)</li>\n\t<li>Sistem Manajemen Energi</li>\n\t<li>Otentikasi dan Pembayaran</li>\n\t<li>History</li>\n\t<li>Company Management</li>\n\t<li>Report</li>\n\t<li>Dll</li>\n</ul>",
-    "image": "/portfolio/EV-Charging-Station-SSKTAMA/image-title.webp",
-    "images": [
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/1-splace-screen.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/2-property.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/3-profile.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/4-charging.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/5-report.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/6-proccess.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/7-dashboard.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/8-company.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/9-proce.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/9a-installation.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/9b-statistic.webp",
-      "/portfolio/EV-Charging-Station-SSKTAMA/details/9c-support-ticket.webp"
-    ],
-    "date": "2024-02-20",
-    "created_at": "2024-02-20T15:45:16.000000Z"
   },
   {
     "id": "a6c9aa23-ec61-4aac-bc15-18ed9191198a",
@@ -270,7 +402,7 @@
   },
   {
     "id": "043394a2-f321-4c79-b176-533b81ab22c6",
-    "title": "Platform Charity \u201cKita Bantu\u201d",
+    "title": "Platform Charity “Kita Bantu”",
     "slug": "platform-charity-kita-bantu",
     "category": "Website",
     "description": "<p>Platform ini merupakan suatu sistem atau sarana yang digunakan untuk memfasilitasi kegiatan amal atau kegiatan amal yang melibatkan pengumpulan dana dan distribusi bantuan. Selai itu platform ini terdapat pelaporan real-time untuk donatur dan organisasi amal, sehingga mereka dapat melihat langsung dampak dan perkembangan kampanye. Berikut beberapa fitur yang terdapat pada platform ini:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Halaman Home</li>\n\t<li>Penggalangan dana</li>\n\t<li>Profil Pengguna</li>\n\t<li>Buat Kampanye</li>\n\t<li>Pengelolaan Relawan</li>\n\t<li>Sosial Media dan Berbagi</li>\n\t<li>Dll</li>\n</ul>",
