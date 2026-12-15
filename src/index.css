@@ -25,6 +25,54 @@
   background-color: #2b2d33;
 }
 
+/* Hero: dua CTA (primer terisi, sekunder outline) */
+.dizme_tm_hero .button {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.dizme_tm_hero .dizme_tm_button.is-secondary a {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.dizme_tm_hero .dizme_tm_button.is-secondary a:before {
+  height: 0;
+}
+
+.dizme_tm_hero .dizme_tm_button.is-secondary a:hover {
+  border-color: #f75023;
+}
+
+.dizme_tm_hero .dizme_tm_button.is-secondary a:hover:before {
+  height: 110%;
+}
+
+.dizme_tm_hero .dizme_tm_button.is-secondary a:hover span {
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .dizme_tm_hero .button {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dizme_tm_hero .button .dizme_tm_button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .dizme_tm_hero .button .social {
+    padding-left: 0;
+    margin-top: 4px;
+  }
+}
+
+/* Philosophy: satu pernyataan, tanpa blok penulis */
+.dizme_tm_testimonials .philosophy .text {
+  margin-bottom: 0;
+}
+
 /* Card portfolio/blog: gambar sebelumnya dimuat 2x
    (<img> transparan sebagai penentu tinggi + background CSS yang sama).
    Semua thumbnail 1640x924 (16:9), jadi tinggi bisa ditentukan lewat rasio. */

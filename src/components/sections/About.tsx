@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const About = () => {
 
@@ -81,14 +82,14 @@ const About = () => {
             </div>
             <div className="right">
               <div className="title wow fadeInUp" data-wow-duration="1s">
-                <span>I'm a Software Engineer</span>
-                <h3>Innovating Through Code, Passionately</h3>
+                <span>About Me</span>
+                <h3>Turning Ideas Into Digital Solutions</h3>
               </div>
               <div className="text wow fadeInUp" data-wow-duration="1s">
-                <p>Hello there! I'm a software engineer, and I'm very passionate and dedicated to my work. With 5 years experience as a professional software engineer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the process, from discussion and collaboration.</p>
+                <p>I'm a Software Engineer with over five years of professional experience, and I enjoy solving problems through technology. I focus on building reliable, scalable, and user-friendly applications that help businesses work smarter and grow faster.</p>
               </div>
               <div className="dizme_tm_button wow fadeInUp" data-wow-duration="1s">
-                <a className="anchor" href="#contact"><span>Hire Me</span></a>
+                <Link className="anchor" to="/#contact"><span>Let's Talk</span></Link>
               </div>
             </div>
           </div>

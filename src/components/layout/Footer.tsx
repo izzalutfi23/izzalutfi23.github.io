@@ -52,7 +52,7 @@ const Footer = () => {
                 <br />
                 <span>Extraordinary</span>
               </h2>
-              <p>Have an idea? Let's transform it into reality together.</p>
+              <p>Have an idea, a project, or an opportunity in mind? I'd love to hear about it. Let's connect and make something meaningful happen.</p>
             </div>
 
             {/* Availability Banner */}
@@ -108,9 +108,9 @@ const Footer = () => {
                   <div className="card_label">Recommended</div>
                   <h3>WhatsApp</h3>
                   <span className="card_value">+62 852 1053 9260</span>
-                  <p>Get instant response, usually within minutes</p>
+                  <p>Let's chat directly.</p>
                   <div className="card_action">
-                    <span>Start Chat</span>
+                    <span>Start a Conversation</span>
                     <i className="icon-right-open"></i>
                   </div>
                 </div>
@@ -130,7 +130,7 @@ const Footer = () => {
                   <div className="card_label">Professional</div>
                   <h3>Email</h3>
                   <span className="card_value">izzalutfi045@gmail.com</span>
-                  <p>For formal inquiries and detailed discussions</p>
+                  <p>Send me a message.</p>
                   <div className="card_action">
                     <span>Send Email</span>
                     <i className="icon-right-open"></i>
@@ -149,7 +149,7 @@ const Footer = () => {
                   <div className="card_label">Base Location</div>
                   <h3>Location</h3>
                   <span className="card_value">Grobogan, Jawa Tengah</span>
-                  <p>Open for remote collaboration worldwide</p>
+                  <p>Based in Grobogan, Jawa Tengah, Indonesia.</p>
                   <div className="card_action">
                     <span>View Map</span>
                     <i className="icon-right-open"></i>
@@ -243,14 +243,11 @@ const Footer = () => {
             <div className="inner">
               <div className="left">
                 <p>
-                  Crafted with{" "}
-                  <span className="heart">
-                    <i className="icon-heart"></i>
-                  </span>{" "}
-                  by{" "}
-                  <a href="https://izzalutfi.com" target="_blank">
+                  © {new Date().getFullYear()}{" "}
+                  <a href="https://izzalutfi.com" target="_blank" rel="noopener noreferrer">
                     Muhammad Izza Lutfi
                   </a>
+                  . All rights reserved.
                 </p>
               </div>
               <div className="right">

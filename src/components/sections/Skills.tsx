@@ -6,9 +6,9 @@ const Skills = () => {
           <div className="wrapper">
             <div className="left">
               <div className="dizme_tm_main_title wow fadeInUp" data-wow-duration="1s" data-align="left">
-                <span>Coding is My Passion</span>
-                <h3>I Develop Skills Regularly to Keep Me Update</h3>
-                <p>Here are some of the skills I have mastered to create software that prioritizes resource effectiveness and timeliness</p>
+                <span>Technology &amp; Expertise</span>
+                <h3>Always Learning, Always Building</h3>
+                <p>Technology evolves, and so do I. I continuously explore new tools, improve my technical skills, and adapt to modern development practices to build better solutions.</p>
               </div>
               <div className="dizme_tm_partners" style={{ marginTop: '21px' }}>
                 <div className="partners_inner">

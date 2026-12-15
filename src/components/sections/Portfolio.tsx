@@ -39,11 +39,11 @@ const Portfolio = () => {
           <div className="container">
             <div className="dizme_tm_main_title" data-align="center">
               <span>Portfolio</span>
-              <h3>My Amazing Works</h3>
+              <h3>Selected Projects</h3>
               <p>
-                Explore a captivating world of innovation and creativity through
-                my Portfolio. Witness transformative projects that exemplify my
-                dedication to crafting elegant software solutions
+                A collection of projects I&apos;ve designed and developed,
+                showcasing my approach to solving real-world problems through
+                technology.
               </p>
             </div>
             <div className="news_list">

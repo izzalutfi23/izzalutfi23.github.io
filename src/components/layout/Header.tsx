@@ -9,8 +9,8 @@ const Header = ({ activeSection }: HeaderProps) => {
   const navItems = [
     { label: "Home", href: "/", section: "home" },
     { label: "About", href: "/#about", section: "about" },
-    { label: "Portfolio", href: "/#portfolio", section: "portfolio" },
-    { label: "Service", href: "/#service", section: "service" },
+    { label: "Projects", href: "/#portfolio", section: "portfolio" },
+    { label: "Services", href: "/#service", section: "service" },
     // { label: "Blog", href: "/#blog" },
     { label: "Contact", href: "/#contact", section: "contact" },
   ];

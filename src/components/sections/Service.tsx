@@ -5,26 +5,26 @@ const Service = () => {
     {
       icon: 'anchor.svg',
       brush: '1.png',
-      title: 'Software Design',
-      description: 'Create a plan and architecture for the software system based on the gathered requirements'
+      title: 'Software Architecture & Design',
+      description: 'Designing structured, scalable, and maintainable software solutions tailored to business needs.'
     },
     {
       icon: 'physics.svg',
       brush: '2.png',
-      title: 'Requirement Gathering',
-      description: 'Understand client software requirements by collaborating to gather detailed requirements and specifications for a project'
+      title: 'Requirement Analysis',
+      description: 'Understanding business goals, analyzing requirements, and translating ideas into actionable technical solutions.'
     },
     {
       icon: 'contact.svg',
       brush: '3.png',
-      title: 'Coding and Development',
-      description: 'Write code to implement the software according to the design and specifications'
+      title: 'Software Development',
+      description: 'Building functional, efficient, and user-friendly applications using modern technologies and best practices.'
     },
     {
       icon: 'web.svg',
       brush: '4.png',
       title: 'Project Management',
-      description: 'Manage development timelines, coordinate tasks with the team, and ensure that projects stay on track'
+      description: 'Managing development workflows, coordinating tasks, and ensuring projects are delivered efficiently.'
     }
   ];
 
@@ -34,8 +34,8 @@ const Service = () => {
         <div className="container">
           <div className="dizme_tm_main_title" data-align="center">
             <span>Services</span>
-            <h3>What I Do for Clients</h3>
-            <p>With the experience and skills that I have, I can help solve your business problems and change to the digital era</p>
+            <h3>How I Bring Ideas to Life</h3>
+            <p>From planning to deployment, I help transform business requirements into reliable digital products through thoughtful engineering and effective collaboration.</p>
           </div>
           <div className="service_list">
             <ul>
