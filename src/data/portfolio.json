@@ -1,5 +1,66 @@
 [
   {
+    "id": "f371c0f1-334a-4e95-85f6-5f0bd366dc67",
+    "title": "Titen — Asisten Keuangan",
+    "slug": "titen",
+    "category": "Web Application",
+    "description": "<p>Titen adalah aplikasi pencatat keuangan pribadi dan keluarga berbasis web dengan tagline <em>“Saben rupiah ketiten”</em> — setiap rupiah dicatat teliti. Pengguna dapat mencatat pemasukan, pengeluaran, dan transfer dengan cepat, baik melalui aplikasi web maupun bot Telegram. Cukup kirim pesan seperti \"beli makan 25 ribu\" atau foto struk belanja, AI akan membaca dan merapikannya menjadi transaksi lengkap dengan akun, kategori, dan tanggal.</p>\n\n<p>Satu akun Titen dapat menghubungkan beberapa akun Telegram, sehingga seluruh anggota keluarga bisa mencatat transaksi dari perangkat masing-masing ke dalam satu dasbor. Dilengkapi ringkasan saldo, grafik pemasukan dan pengeluaran, rincian per kategori, riwayat mutasi akun, sampai lampiran foto struk dan detail hasil pemrosesan AI. Seluruh halaman responsif, nyaman dipakai di desktop maupun ponsel.</p>\n\n<p>Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Autentikasi: daftar, masuk dengan email atau Google, lupa password, dan profil</li>\n\t<li>Dashboard: total saldo, pemasukan, pengeluaran, arus kas, dan pengeluaran per kategori</li>\n\t<li>Transaksi: tambah, edit, hapus, filter tipe/tanggal/kategori/akun, dan detail transaksi</li>\n\t<li>Pencatatan lewat Telegram dengan bahasa natural</li>\n\t<li>Pemindaian foto struk belanja dengan AI (rincian item, jumlah, harga, total)</li>\n\t<li>Transfer antar akun</li>\n\t<li>Manajemen akun: tunai, bank, dan e-wallet</li>\n\t<li>Manajemen kategori pemasukan dan pengeluaran</li>\n\t<li>Integrasi dan pengelolaan akun Telegram keluarga</li>\n\t<li>Riwayat mutasi dan info lengkap tiap akun</li>\n\t<li>Profil pengguna dan ganti password</li>\n\t<li>Landing page responsif</li>\n</ul>",
+    "image": "/portfolio/titen/home.webp",
+    "images": [
+      "/portfolio/titen/desktop/landing.webp",
+      "/portfolio/titen/desktop/dashboard.webp",
+      "/portfolio/titen/desktop/transaksi.webp",
+      "/portfolio/titen/desktop/transaksi-form.webp",
+      "/portfolio/titen/desktop/transaksi-detail.webp",
+      "/portfolio/titen/desktop/transaksi-detail-struk.webp",
+      "/portfolio/titen/desktop/akun.webp",
+      "/portfolio/titen/desktop/akun-detail.webp",
+      "/portfolio/titen/desktop/kategori.webp",
+      "/portfolio/titen/desktop/telegram.webp",
+      "/portfolio/titen/desktop/profil.webp",
+      "/portfolio/titen/desktop/login.webp",
+      "/portfolio/titen/desktop/register.webp",
+      "/portfolio/titen/desktop/forgot-password.webp",
+      "/portfolio/titen/mobile/landing.webp",
+      "/portfolio/titen/mobile/dashboard.webp",
+      "/portfolio/titen/mobile/tambah-cepat.webp",
+      "/portfolio/titen/mobile/menu-lainnya.webp",
+      "/portfolio/titen/mobile/transaksi.webp",
+      "/portfolio/titen/mobile/transaksi-form.webp",
+      "/portfolio/titen/mobile/transaksi-detail.webp",
+      "/portfolio/titen/mobile/transaksi-detail-struk.webp",
+      "/portfolio/titen/mobile/akun.webp",
+      "/portfolio/titen/mobile/akun-detail.webp",
+      "/portfolio/titen/mobile/kategori.webp",
+      "/portfolio/titen/mobile/telegram.webp",
+      "/portfolio/titen/mobile/profil.webp",
+      "/portfolio/titen/mobile/login.webp",
+      "/portfolio/titen/mobile/register.webp",
+      "/portfolio/titen/mobile/forgot-password.webp"
+    ],
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T00:00:00.000000Z"
+  },
+  {
+    "id": "17f428cb-c9a0-4615-a172-377ec5d2ccd3",
+    "title": "SIAKU (Sistem Informasi Akademik UMKU)",
+    "slug": "siaku",
+    "category": "Web Application",
+    "description": "<p>SIAKU (Sistem Informasi Akademik Universitas Muhammadiyah Kudus) adalah aplikasi web yang menyatukan seluruh proses akademik kampus dalam satu pintu — dari penyusunan KRS, penjadwalan kuliah, pengelolaan nilai, sampai yudisium, wisuda, dan tracer study. Admin akademik, dosen, dan pengelola program studi bekerja pada satu sumber data yang sama, dengan periode semester yang dapat dipilih sesuai kebutuhan pelaporan.</p>\n\n<p>Halaman dashboard statistik merangkum kondisi akademik secara ringkas: jumlah mahasiswa aktif dan mahasiswa baru, progres pengisian KRS, sebaran status mahasiswa, jumlah mahasiswa per program studi dan angkatan, serta ringkasan kinerja dosen meliputi rasio dosen–mahasiswa, Tridharma, dan jabatan fungsional. Data master dan transaksi disajikan dalam tabel yang dapat difilter, diurutkan, dan diekspor, lengkap dengan status sinkronisasi ke Neofeeder, SIBER, dan layanan pendukung lainnya.</p>\n\n<p>Sistem ini juga dilengkapi modul OBE (Outcome-Based Education) untuk menyusun profil lulusan, CPL, CPMK, hingga pemetaannya, serta rekap pengisian per program studi. Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Dashboard statistik mahasiswa dan dosen</li>\n\t<li>Manajemen mahasiswa, aktivitas kuliah, lulus/drop out</li>\n\t<li>Jadwal kuliah, paket study, KRS, dan KHS</li>\n\t<li>Rekapitulasi presensi, jurnal kuliah, nilai, IPK, perwalian, magang, dan SKPI</li>\n\t<li>Manajemen dosen, dosen wali, Tridharma, dan statistik dosen</li>\n\t<li>Jadwal ujian dan tugas akhir</li>\n\t<li>Wisuda: verifikasi, daftar hadir, pengambilan toga, dan pendamping</li>\n\t<li>Persuratan: surat aktif mahasiswa dan izin penelitian</li>\n\t<li>OBE: profil lulusan, CPL, CPMK, pemetaan, bahan kajian, dan tracer study</li>\n\t<li>Master data: fakultas, prodi, kurikulum, mata kuliah, ruang, kelas, dan periode</li>\n\t<li>Sinkronisasi Neofeeder, SIBER, dan TOEFL serta import/export Excel</li>\n\t<li>Manajemen admin, grup, dan hak akses</li>\n\t<li>Dll</li>\n</ul>",
+    "image": "/portfolio/SIAKU/home.webp",
+    "images": [
+      "/portfolio/SIAKU/details/1-dashboard.webp",
+      "/portfolio/SIAKU/details/2-prodi.webp",
+      "/portfolio/SIAKU/details/3-dosen.webp",
+      "/portfolio/SIAKU/details/4-tabel-jadwal.webp",
+      "/portfolio/SIAKU/details/5-tabel-mahasiswa.webp",
+      "/portfolio/SIAKU/details/6-tabel-rekap-mahasiswa.webp",
+      "/portfolio/SIAKU/details/7-tabel-total-krs.webp"
+    ],
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T00:00:00.000000Z"
+  },
+  {
     "id": "2d12c5e1-1b00-4773-ac5d-29eec054c087",
     "title": "SakuPos (Aplikasi Point of Sale)",
     "slug": "sakupos",
@@ -20,25 +81,6 @@
     ],
     "date": "2026-12-07",
     "created_at": "2026-12-07T00:00:00.000000Z"
-  },
-  {
-    "id": "17f428cb-c9a0-4615-a172-377ec5d2ccd3",
-    "title": "SIAKU (Sistem Informasi Akademik UMKU)",
-    "slug": "siaku",
-    "category": "Web Application",
-    "description": "<p>SIAKU (Sistem Informasi Akademik Universitas Muhammadiyah Kudus) adalah aplikasi web yang menyatukan seluruh proses akademik kampus dalam satu pintu — dari penyusunan KRS, penjadwalan kuliah, pengelolaan nilai, sampai yudisium, wisuda, dan tracer study. Admin akademik, dosen, dan pengelola program studi bekerja pada satu sumber data yang sama, dengan periode semester yang dapat dipilih sesuai kebutuhan pelaporan.</p>\n\n<p>Halaman dashboard statistik merangkum kondisi akademik secara ringkas: jumlah mahasiswa aktif dan mahasiswa baru, progres pengisian KRS, sebaran status mahasiswa, jumlah mahasiswa per program studi dan angkatan, serta ringkasan kinerja dosen meliputi rasio dosen–mahasiswa, Tridharma, dan jabatan fungsional. Data master dan transaksi disajikan dalam tabel yang dapat difilter, diurutkan, dan diekspor, lengkap dengan status sinkronisasi ke Neofeeder, SIBER, dan layanan pendukung lainnya.</p>\n\n<p>Sistem ini juga dilengkapi modul OBE (Outcome-Based Education) untuk menyusun profil lulusan, CPL, CPMK, hingga pemetaannya, serta rekap pengisian per program studi. Fitur utama yang tersedia dalam aplikasi ini meliputi:</p>\n\n<ul style=\"margin-left: 2%;\">\n\t<li>Dashboard statistik mahasiswa dan dosen</li>\n\t<li>Manajemen mahasiswa, aktivitas kuliah, lulus/drop out</li>\n\t<li>Jadwal kuliah, paket study, KRS, dan KHS</li>\n\t<li>Rekapitulasi presensi, jurnal kuliah, nilai, IPK, perwalian, magang, dan SKPI</li>\n\t<li>Manajemen dosen, dosen wali, Tridharma, dan statistik dosen</li>\n\t<li>Jadwal ujian dan tugas akhir</li>\n\t<li>Wisuda: verifikasi, daftar hadir, pengambilan toga, dan pendamping</li>\n\t<li>Persuratan: surat aktif mahasiswa dan izin penelitian</li>\n\t<li>OBE: profil lulusan, CPL, CPMK, pemetaan, bahan kajian, dan tracer study</li>\n\t<li>Master data: fakultas, prodi, kurikulum, mata kuliah, ruang, kelas, dan periode</li>\n\t<li>Sinkronisasi Neofeeder, SIBER, dan TOEFL serta import/export Excel</li>\n\t<li>Manajemen admin, grup, dan hak akses</li>\n\t<li>Dll</li>\n</ul>",
-    "image": "/portfolio/SIAKU/home.webp",
-    "images": [
-      "/portfolio/SIAKU/details/1-dashboard.webp",
-      "/portfolio/SIAKU/details/2-prodi.webp",
-      "/portfolio/SIAKU/details/3-dosen.webp",
-      "/portfolio/SIAKU/details/4-tabel-jadwal.webp",
-      "/portfolio/SIAKU/details/5-tabel-mahasiswa.webp",
-      "/portfolio/SIAKU/details/6-tabel-rekap-mahasiswa.webp",
-      "/portfolio/SIAKU/details/7-tabel-total-krs.webp"
-    ],
-    "date": "2026-12-10",
-    "created_at": "2026-12-10T00:00:00.000000Z"
   },
   {
     "id": "1ac772fa-616e-4f40-afe9-db16db0a81c9",
