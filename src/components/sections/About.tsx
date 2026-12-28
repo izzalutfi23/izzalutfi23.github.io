@@ -61,7 +61,7 @@ const About = () => {
           <div className="wrapper">
             <div className="left">
               <div className="image">
-                <img src="/frontend/img/skills/4.webp" alt="Code on monitors at a developer workspace" width={531} height={801} loading="lazy" decoding="async" />
+                <img src="/frontend/img/about/code-monitors.webp" alt="Code on monitors at a developer workspace" width={531} height={660} loading="lazy" decoding="async" />
                 <div className="numbers year">
                   <div className="wrapper">
                     <h3>
